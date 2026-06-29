@@ -1,0 +1,21 @@
+{
+  "name": "potondoca-elite",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "bunx concurrently \"bun run --filter backend dev\" \"bun run --filter frontend dev\"",
+    "dev:backend": "bun run --filter backend dev",
+    "dev:frontend": "bun run --filter frontend dev",
+    "build:backend": "bun run --filter backend build",
+    "build:frontend": "bun run --filter frontend build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "@types/bun": "latest"
+  },
+  "type": "module"
+}
